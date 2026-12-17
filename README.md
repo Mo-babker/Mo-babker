@@ -1,27 +1,72 @@
-# Mohamed Babker
-**Software Engineering Student | Backend Developer | Data Science Enthusiast**
 
-Hi, I'm Mohamed. I am a Software Engineering student at Atatürk University in Erzurum. My technical focus lies at the intersection of backend architecture, parallel computing, and data analytics. I enjoy building robust systems, optimizing performance at the hardware level, and extracting actionable insights from data.
+# Mohamed Babker
+
+**Software Engineering Student | Aspiring AI & Data Science Engineer | Python Developer**
+
+Hi, I'm Mohamed! I'm a Software Engineering student at **Atatürk University**, Türkiye, expected to graduate in **May 2028**.
+
+I'm particularly interested in **Artificial Intelligence, Machine Learning, and Data Science**, with a broader software engineering background in backend development, databases, and parallel computing.
+
+I enjoy building practical software solutions, analyzing data, exploring intelligent systems, and understanding how technology can solve real-world problems.
 
 ### What I'm Doing Currently
-* Advancing my data science capabilities as a participant in the **GCI World 2026** program, offered by Matsuo Laboratory (University of Tokyo) in partnership with JICA.
-* Developing algorithms and exploring parallel computing optimizations using OpenCL and AMD HSA architecture.
-* Building backend architectures and RESTful APIs using ASP.NET Core and PHP.
+
+- Participating in **GCI World 2026**, organized by Matsuo-Iwasawa Laboratory at the University of Tokyo with support from JICA.
+- Deepening my knowledge of **Artificial Intelligence, Machine Learning, and Data Science**.
+- Strengthening my Python and data analysis skills using **Pandas, NumPy, and Scikit-learn**.
+- Exploring software engineering concepts, backend development, and practical applications of data-driven technologies.
+- Looking for opportunities to gain hands-on industry experience through internships and collaborative projects.
 
 ### Tech Stack & Tools
-* **Languages:** C, C++, C#, Python, PHP, Dart
-* **Data Science & ML:** NumPy, Pandas, Scikit-learn, SciPy
-* **Frameworks & Tech:** ASP.NET Core Web API, Flutter, Windows Forms
-* **Databases & Systems:** MySQL, OpenCL, Heterogeneous System Architecture (HSA)
+
+**Programming Languages**
+- Python, C, C++, C#, PHP, Dart
+
+**Data Science & Machine Learning**
+- NumPy, Pandas, Scikit-learn, SciPy
+
+**Frameworks & Development**
+- ASP.NET Core Web API, Flutter, Windows Forms
+
+**Databases & Technologies**
+- MySQL, OpenCL, Heterogeneous System Architecture (HSA)
 
 ### Highlighted Projects
-* **OpenCL Matrix Multiplication:** A parallel computing benchmark evaluating CPU vs. GPU performance and zero-copy memory mapping on AMD APU architecture, achieving significant execution speedups.
-* **Campus Placement Data Mining:** An end-to-end analytical pipeline using classification, K-Means clustering, and Apriori association rules to predict and analyze student employability factors.
-* **CyberShield:** A desktop and mobile security scanner built with C# and Flutter, utilizing the VirusTotal and Google Safe Browsing APIs to analyze URLs for malware and phishing threats.
-* **Engineering Education Platform:** Designed the database schema and implemented the PHP-based backend and API endpoints for a specialized educational platform.
+
+**OpenCL Matrix Multiplication**
+- A parallel computing benchmark comparing CPU and GPU performance.
+- Explores zero-copy memory mapping and parallel processing on AMD APU architecture.
+
+**Campus Placement Data Mining**
+- An analytical pipeline using classification, K-Means clustering, and Apriori association rules.
+- Focuses on analyzing student employability factors and identifying meaningful patterns.
+
+**CyberShield**
+- A desktop and mobile security scanner developed using C# and Flutter.
+- Integrates VirusTotal and Google Safe Browsing APIs to identify potentially malicious URLs and phishing threats.
+
+**Engineering Education Platform**
+- Designed database schemas and implemented backend functionality using PHP.
+- Developed API endpoints for a specialized educational platform.
+
+### Education & Certifications
+
+- **B.Sc. in Software Engineering** — Atatürk University (Expected May 2028)
+- **Turkish Language Proficiency Certificate (C1)** — Atatürk University TÖMER (2024)
+
+### Languages
+- Arabic — Native
+- Turkish — C1 (Certified)
+- English — B2
 
 ### Beyond the Screen
-When I'm not writing code or debugging systems, you can usually find me listening to music, taking a walk, or reading books.
+
+Outside programming, I enjoy listening to music, taking walks, and reading books.
 
 ---
-*Feel free to explore my repositories. Let's connect if you want to discuss software architecture, data science, or parallel computing.*
+
+I'm always interested in connecting with people working in **Artificial Intelligence, Data Science, and Software Engineering**.
+
+Feel free to explore my repositories or connect with me!
+
+**Let's build something meaningful.**
